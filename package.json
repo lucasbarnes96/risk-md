@@ -1,0 +1,13 @@
+{
+  "name": "risk-md",
+  "private": true,
+  "version": "0.4.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Draft checks for the RISK.md v0.4 white paper. Passing checks is not a review, a certification, or coverage.",
+  "scripts": {
+    "check:docs": "node scripts/check-spec.mjs",
+    "test": "node --test scripts/check-spec.test.mjs",
+    "check": "node --test scripts/check-spec.test.mjs && node scripts/check-spec.mjs"
+  }
+}

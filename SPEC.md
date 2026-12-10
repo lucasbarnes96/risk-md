@@ -316,6 +316,8 @@ The concept is designed around simple, inspectable components:
 - Audit: who generated, reviewed, changed, approved, or shared each version.
 - Extensions: namespaced modules for classes, jurisdictions, and market workflows.
 
+This repository checks the frontmatter fields and required section headings in this draft with `npm run check:docs`. Question registries, stale-evidence lint, material diffs, exports, and audit logs are not implemented here.
+
 The file is not the database, the evidence vault, or the permission system. Software may manage access, evidence, workflows, and audit state while importing or exporting a portable RISK.md. The format should remain usable without requiring one vendor or product.
 
 ## 7. Implementation and Release Path
@@ -335,7 +337,8 @@ Build gate:
 
 Open-source release path:
 
-- Publish a dedicated specification repository with an explicit open-source license, versioning policy, contribution boundary, examples, schemas, and validator.
+- This repository publishes the draft under Apache-2.0, with an example record, a frontmatter schema, and a validator (`npm run check:docs`).
+- Still unpublished: a versioning policy beyond CHANGELOG.md, a contribution boundary, and a governance process.
 - Keep Clara-reviewed provenance dependent on the accepted Clara review workflow, not on access to the open format or tooling.
 - Document migrations and compatibility before changing required fields or status meanings.
 - Prefer compatibility with existing market data standards over a competing vocabulary where those standards already work.
@@ -351,17 +354,18 @@ Success is not publishing another format. It is evidence that a portable, compan
 
 ## 8. Project Scope and Maturity
 
-RISK.md is a Clara-led open-specification draft published for review on clarainsure.com. Clara intends to release reference tooling under an open-source license, but a dedicated public repository, license, and governance process have not yet been released. RISK.md is not an adopted insurance standard, a certification, a separate Clara product, or a claim that market participants should rely on self-reported Markdown.
+RISK.md is a Clara-led open-specification draft published for review on clarainsure.com and in this repository under the Apache-2.0 license. This repository includes a draft validator for the frontmatter and required sections in this white paper. A governance process and a broader public reference package are not part of this release. RISK.md is not an adopted insurance standard, a certification, a separate Clara product, or a claim that market participants should rely on self-reported Markdown.
 
 The current technical resources are:
 
-- this white paper;
+- this white paper and this repository;
 - a public Markdown mirror;
-- a downloadable PDF; and
+- a downloadable PDF;
+- a draft frontmatter schema, example record, and validator in this repository (`npm run check:docs`);
 - a public intake contract, JSON schema, and examples used by the current Clara account; and
 - an internal reference implementation being prepared for a deliberate public release.
 
-A dedicated specification repository, open-source license, public reference package, versioning policy, and governance process are the next release layer. Their publication must not imply industry adoption or make Clara-reviewed status available outside Clara's accepted review process.
+This repository and the Apache-2.0 license are published. A broader public reference package, a versioning policy beyond CHANGELOG.md, and a governance process remain unpublished. Publishing them must not imply industry adoption or make Clara-reviewed status available outside Clara's accepted review process.
 
 ## 9. Conclusion
 

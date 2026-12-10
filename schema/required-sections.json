@@ -1,0 +1,17 @@
+{
+  "source": "SPEC.md section 3, list under 'The body should include, at minimum:'",
+  "sections": [
+    "executive risk summary",
+    "legal entities, ownership, governance, and jurisdictions",
+    "operations, revenue, products, customers, and material dependencies",
+    "enterprise risk register and decision thresholds",
+    "controls, policies, tests, and evidence",
+    "cyber, technology, data, AI, and automation risk",
+    "contracts, vendors, and third-party obligations",
+    "financial, capital, and insurance context",
+    "claims, incidents, disputes, circumstances, and loss history",
+    "missing information and expected reviewer questions",
+    "review notes, sharing boundaries, escalation, and attestation",
+    "instructions for authorized agents using the record"
+  ]
+}
